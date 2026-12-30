@@ -1,0 +1,10 @@
+<!-- @dsCard group="Displaying Data" height=150 subtitle="Pill with count" -->
+<style>body{padding:24px}.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.col{display:flex;flex-direction:column;gap:16px}.cap{font-size:12px;line-height:16px;color:var(--text-sub-600);margin-bottom:8px}</style><div id="root"></div>
+<script>(function(){const { Icon, Button, ButtonGroup, CompactButton, FancyButton, LinkButton, Avatar, AvatarGroup, AvatarGroupCompact, Badge, Banner, DataTable, Divider, Kbd, ProgressBar, ProgressCircle, Rating, StatusBadge, Tag, Alert, Notification, Toast, Tooltip, Label, Hint, Input, Textarea, Checkbox, Radio, Switch, Slider, Select, DigitInput, FileUpload, FileFormatIcon, ColorPicker, Datepicker, Accordion, Breadcrumb, SegmentedControl, TabMenuHorizontal, TabMenuVertical, DotStepper, HorizontalStepper, VerticalStepper, Pagination, Modal, Drawer, Dropdown, Popover, CommandMenu, LineChart, AreaChart, BarChart, DonutChart, Sparkline, Spinner, Skeleton, EmptyState, Card, StatTile, SocialButton, Toaster, toast } = window.OpenUI;
+const Cap = ({ children }) => /* @__PURE__ */ React.createElement("div", { className: "cap" }, children);
+const App = () => {
+  const A = [{ initials: "AB", color: "blue" }, { initials: "CD", color: "purple" }, { initials: "EF", color: "yellow" }, { initials: "GH", color: "sky" }];
+  return /* @__PURE__ */ React.createElement("div", { className: "col" }, /* @__PURE__ */ React.createElement(AvatarGroupCompact, { avatars: A, size: 32, total: 12 }), /* @__PURE__ */ React.createElement(AvatarGroupCompact, { avatars: A, size: 24, total: 6 }), /* @__PURE__ */ React.createElement(AvatarGroupCompact, { avatars: A.slice(0, 2), size: 20, total: 2 }));
+};
+ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(App, null));
+})();</script>

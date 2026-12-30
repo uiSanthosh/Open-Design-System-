@@ -1,0 +1,10 @@
+<!-- @dsCard group="Feedback" height=230 subtitle="438px stroke card" -->
+<style>body{padding:24px}.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.col{display:flex;flex-direction:column;gap:16px}.cap{font-size:12px;line-height:16px;color:var(--text-sub-600);margin-bottom:8px}</style><div id="root"></div>
+<script>(function(){const { Icon, Button, ButtonGroup, CompactButton, FancyButton, LinkButton, Avatar, AvatarGroup, AvatarGroupCompact, Badge, Banner, DataTable, Divider, Kbd, ProgressBar, ProgressCircle, Rating, StatusBadge, Tag, Alert, Notification, Toast, Tooltip, Label, Hint, Input, Textarea, Checkbox, Radio, Switch, Slider, Select, DigitInput, FileUpload, FileFormatIcon, ColorPicker, Datepicker, Accordion, Breadcrumb, SegmentedControl, TabMenuHorizontal, TabMenuVertical, DotStepper, HorizontalStepper, VerticalStepper, Pagination, Modal, Drawer, Dropdown, Popover, CommandMenu, LineChart, AreaChart, BarChart, DonutChart, Sparkline, Spinner, Skeleton, EmptyState, Card, StatTile, SocialButton, Toaster, toast } = window.OpenUI;
+const Cap = ({ children }) => /* @__PURE__ */ React.createElement("div", { className: "cap" }, children);
+const App = () => {
+  return /* @__PURE__ */ React.createElement(Notification, { status: "success", title: "Invoice sent", onClose: () => {
+  }, actions: /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(LinkButton, { size: "small", variant: "gray", underline: true }, "Undo"), /* @__PURE__ */ React.createElement(LinkButton, { size: "small", variant: "primary", underline: true }, "View")) }, "We emailed the invoice to the customer.");
+};
+ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(App, null));
+})();</script>

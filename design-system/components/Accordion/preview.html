@@ -1,0 +1,10 @@
+<!-- @dsCard group="Layout" height=520 subtitle="Single or multiple, arrow position" -->
+<style>body{padding:24px}.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.col{display:flex;flex-direction:column;gap:16px}.cap{font-size:12px;line-height:16px;color:var(--text-sub-600);margin-bottom:8px}</style><div id="root"></div>
+<script>(function(){const { Icon, Button, ButtonGroup, CompactButton, FancyButton, LinkButton, Avatar, AvatarGroup, AvatarGroupCompact, Badge, Banner, DataTable, Divider, Kbd, ProgressBar, ProgressCircle, Rating, StatusBadge, Tag, Alert, Notification, Toast, Tooltip, Label, Hint, Input, Textarea, Checkbox, Radio, Switch, Slider, Select, DigitInput, FileUpload, FileFormatIcon, ColorPicker, Datepicker, Accordion, Breadcrumb, SegmentedControl, TabMenuHorizontal, TabMenuVertical, DotStepper, HorizontalStepper, VerticalStepper, Pagination, Modal, Drawer, Dropdown, Popover, CommandMenu, LineChart, AreaChart, BarChart, DonutChart, Sparkline, Spinner, Skeleton, EmptyState, Card, StatTile, SocialButton, Toaster, toast } = window.OpenUI;
+const Cap = ({ children }) => /* @__PURE__ */ React.createElement("div", { className: "cap" }, children);
+const App = () => {
+  const it = [{ title: "How do I get started?", content: "Install the base components and add the tokens.", icon: "question-line" }, { title: "Is dark mode supported?", content: 'Yes. Set data-theme="dark".', icon: "information-line" }, { title: "Can I customize?", content: "Edit the token values.", icon: "settings-3-line" }];
+  return /* @__PURE__ */ React.createElement("div", { className: "col", style: { maxWidth: 460, gap: 24 } }, /* @__PURE__ */ React.createElement(Accordion, { defaultOpen: [0], items: it }), /* @__PURE__ */ React.createElement(Accordion, { arrow: "left", defaultOpen: [0], items: [{ title: "Arrow on the left", content: "The content lines up with the title." }, { title: "Second item", content: "More content." }, { title: "Disabled item", content: "Hidden.", disabled: true }] }));
+};
+ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(App, null));
+})();</script>

@@ -1,0 +1,27 @@
+<!-- @dsCard height=320 -->
+<style>html,body{margin:0;background:var(--bg-white-0)}svg{display:block;width:960px;height:320px}
+.b-blue{fill:var(--primary-base);rx:var(--radius-20)}.b-ink{fill:var(--bg-strong-950);rx:var(--radius-20)}.b-tint{fill:var(--blue-200);rx:var(--radius-10)}.b-amber{fill:var(--orange-500);rx:var(--radius-10)}.b-green{fill:var(--green-500);rx:var(--radius-10)}
+.t-soft{fill:var(--bg-soft-200);rx:var(--radius-10)}.t-blue{fill:var(--blue-300);rx:var(--radius-10)}
+.name{font-family:var(--font-sans);font-weight:500;font-size:96px;letter-spacing:-0.01em;fill:var(--text-strong-950)}.tag{font-family:var(--font-sans);font-size:14px;fill:var(--text-sub-600)}</style>
+<!-- blocks: primary-base slab 4x4 tiles (radius-20), bg-strong-950 ink slab 3x4 (radius-20), blue-200 tint 3x2, orange-500 2x2, green-500 1x1 (radius-10); tile pitch 48px, sides are multiples of space-12.
+arrangement: flush modular grid from x=480, blocks overlap-free, unequal sizes staggered down and right.
+pattern: single and two-wide tiles (bg-soft-200, blue-300) fill the free cells, the way Open UI components merge in dense UI; row chosen for its modular, radius-cut component grid.
+steps/radii: 40px tiles, 8px gutters, radius-10 and radius-20 from tokens. -->
+<svg viewBox="0 0 960 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Open UI">
+<rect class="b-blue" x="480" y="16" width="184" height="184"/>
+<rect class="b-ink" x="672" y="112" width="136" height="184"/>
+<rect class="b-tint" x="816" y="16" width="136" height="88"/>
+<rect class="b-amber" x="864" y="208" width="88" height="88"/>
+<rect class="b-green" x="816" y="112" width="40" height="40"/>
+<rect class="t-blue" x="720" y="16" width="40" height="40"/>
+<rect class="t-blue" x="672" y="64" width="40" height="40"/>
+<rect class="t-soft" x="720" y="64" width="40" height="40"/>
+<rect class="t-blue" x="768" y="64" width="40" height="40"/>
+<rect class="t-soft" x="864" y="112" width="40" height="40"/>
+<rect class="t-blue" x="912" y="112" width="40" height="40"/>
+<rect class="t-soft" x="480" y="208" width="40" height="40"/>
+<rect class="t-soft" x="528" y="208" width="40" height="40"/>
+<rect class="t-soft" x="624" y="208" width="40" height="40"/>
+<text class="name" x="40" y="246">Open UI</text>
+<text class="tag" x="42" y="284">Radix behavior, Tailwind styling, one set of tokens.</text>
+</svg>
