@@ -1,0 +1,15 @@
+<!-- @dsCard group="Charts" height=1120 subtitle="Grouped, stacked, horizontal" -->
+<style>body{padding:24px}.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.col{display:flex;flex-direction:column;gap:16px}.cap{font-size:12px;line-height:16px;color:var(--text-sub-600);margin-bottom:8px}</style><div id="root"></div>
+<script>(function(){const { Icon, Button, ButtonGroup, CompactButton, FancyButton, LinkButton, Avatar, AvatarGroup, AvatarGroupCompact, Badge, Banner, DataTable, Divider, Kbd, ProgressBar, ProgressCircle, Rating, StatusBadge, Tag, Alert, Notification, Toast, Tooltip, Label, Hint, Input, Textarea, Checkbox, Radio, Switch, Slider, Select, DigitInput, FileUpload, FileFormatIcon, ColorPicker, Datepicker, Accordion, Breadcrumb, SegmentedControl, TabMenuHorizontal, TabMenuVertical, DotStepper, HorizontalStepper, VerticalStepper, Pagination, Modal, Drawer, Dropdown, Popover, CommandMenu, LineChart, AreaChart, BarChart, DonutChart, Sparkline, Spinner, Skeleton, EmptyState, Card, StatTile, SocialButton, Toaster, toast } = window.OpenUI;
+const Cap = ({ children }) => /* @__PURE__ */ React.createElement("div", { className: "cap" }, children);
+const App = () => {
+  const q = ["Q1", "Q2", "Q3", "Q4"];
+  const s1 = { name: "2025", data: [42, 55, 48, 61] };
+  const s2 = { name: "2026", data: [58, 66, 72, 84] };
+  const cats = ["Construction", "IT services", "Logistics", "Facilities", "Marketing", "Legal"];
+  const spend = { name: "Spend", data: [820, 640, 510, 380, 240, 120] };
+  const a = { name: "Approved", data: [30, 42, 38, 50] }, b = { name: "Pending", data: [12, 15, 18, 20] }, c = { name: "Rejected", data: [6, 4, 9, 5] };
+  return /* @__PURE__ */ React.createElement("div", { className: "col", style: { gap: 36 } }, /* @__PURE__ */ React.createElement(BarChart, { title: "Spend by quarter", description: "Grouped, in thousands of dollars", series: [s1, s2], labels: q, height: 240, valueFormat: (v) => v === 0 ? "$0" : "$" + v + "K", referenceLines: [{ value: 70, label: "Budget" }] }), /* @__PURE__ */ React.createElement(BarChart, { title: "Requests by status", description: "Stacked", series: [a, b, c], labels: q, stacked: true, height: 240, tableView: true }), /* @__PURE__ */ React.createElement(BarChart, { title: "Spend by category", series: [spend], labels: cats, horizontal: true, height: 260, valueFormat: (v) => v === 0 ? "$0" : "$" + v + "K" }));
+};
+ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(App, null));
+})();</script>

@@ -1,0 +1,36 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-13T11:38:16Z"
+  },
+  "title": "Open UI",
+  "namespace": "OpenUI",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "sections": {},
+  "groups": [],
+  "assetGroups": {},
+  "blobs": {},
+  "docs": {
+    "readme": "project/README.md",
+    "sections": [
+      "project/dark-mode.md"
+    ]
+  },
+  "lastChange": {
+    "by": "Sandy",
+    "at": "2026-12-30T07:06:56Z",
+    "via": "Claude chat",
+    "note": "Full review fixes: props and refs pass through on all components, aria-invalid and Select name/id, Datepicker and Rating ARIA, AA contrast tokens, RTL support, small-screen rules"
+  }
+}

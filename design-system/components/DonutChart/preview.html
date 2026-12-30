@@ -1,0 +1,10 @@
+<!-- @dsCard group="Charts" height=760 subtitle="Donut and pie with legend" -->
+<style>body{padding:24px}.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.col{display:flex;flex-direction:column;gap:16px}.cap{font-size:12px;line-height:16px;color:var(--text-sub-600);margin-bottom:8px}</style><div id="root"></div>
+<script>(function(){const { Icon, Button, ButtonGroup, CompactButton, FancyButton, LinkButton, Avatar, AvatarGroup, AvatarGroupCompact, Badge, Banner, DataTable, Divider, Kbd, ProgressBar, ProgressCircle, Rating, StatusBadge, Tag, Alert, Notification, Toast, Tooltip, Label, Hint, Input, Textarea, Checkbox, Radio, Switch, Slider, Select, DigitInput, FileUpload, FileFormatIcon, ColorPicker, Datepicker, Accordion, Breadcrumb, SegmentedControl, TabMenuHorizontal, TabMenuVertical, DotStepper, HorizontalStepper, VerticalStepper, Pagination, Modal, Drawer, Dropdown, Popover, CommandMenu, LineChart, AreaChart, BarChart, DonutChart, Sparkline, Spinner, Skeleton, EmptyState, Card, StatTile, SocialButton, Toaster, toast } = window.OpenUI;
+const Cap = ({ children }) => /* @__PURE__ */ React.createElement("div", { className: "cap" }, children);
+const App = () => {
+  const d = [{ name: "Open", value: 128 }, { name: "In review", value: 64 }, { name: "Awarded", value: 42 }, { name: "Closed", value: 18 }];
+  return /* @__PURE__ */ React.createElement("div", { className: "col", style: { gap: 36 } }, /* @__PURE__ */ React.createElement(DonutChart, { title: "Tenders by status", description: "Hover a segment", data: d, centerLabel: "Tenders", size: 200 }), /* @__PURE__ */ React.createElement("div", { className: "row", style: { alignItems: "flex-start", gap: 48 } }, /* @__PURE__ */ React.createElement(DonutChart, { title: "Pie", data: d, pie: true, size: 160, legend: "bottom" }), /* @__PURE__ */ React.createElement(DonutChart, { title: "Thin ring", data: d.slice(0, 3), thickness: 12, size: 160, legend: "bottom", centerValue: "234", centerLabel: "Active" })));
+};
+ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(App, null));
+})();</script>
