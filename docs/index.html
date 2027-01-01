@@ -1906,7 +1906,10 @@ function usePresence(open, ms = 160) {
   return [mounted, state];
 }
 const FOCUSABLE = 'a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+const DLG_STACK = [];
 function useDialog(ref, active, onClose) {
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
   useEffect(() => {
     if (!active) return void 0;
     const el = ref.current;
@@ -1914,12 +1917,8 @@ function useDialog(ref, active, onClose) {
     const prev = document.activeElement;
     const f0 = el.querySelector(FOCUSABLE);
     (f0 || el).focus({ preventScroll: true });
+    DLG_STACK.push(el);
     const onKey = (e) => {
-      if (e.key === "Escape") {
-        e.stopPropagation();
-        onClose && onClose();
-        return;
-      }
       if (e.key !== "Tab") return;
       const f = [...el.querySelectorAll(FOCUSABLE)];
       if (!f.length) {
@@ -1935,9 +1934,18 @@ function useDialog(ref, active, onClose) {
         first.focus();
       }
     };
+    const onEsc = (e) => {
+      if (e.key !== "Escape" || e.defaultPrevented || DLG_STACK[DLG_STACK.length - 1] !== el) return;
+      e.stopPropagation();
+      closeRef.current && closeRef.current();
+    };
     el.addEventListener("keydown", onKey);
+    document.addEventListener("keydown", onEsc);
     return () => {
       el.removeEventListener("keydown", onKey);
+      document.removeEventListener("keydown", onEsc);
+      const i = DLG_STACK.lastIndexOf(el);
+      if (i >= 0) DLG_STACK.splice(i, 1);
       if (prev && prev.focus) prev.focus({ preventScroll: true });
     };
   }, [active]);
