@@ -1,7 +1,7 @@
 # Open-Design-System-
 Open design system to build Workable application.
 
-**Open UI** is a React component library and style guide: 75 components, design tokens, light and dark themes, charts, and accessibility built in. It is MIT licensed (see `design-system/LICENSE.md` for the credit to AlignUI v1.2).
+**Open UI** is a React component library and style guide: 93 components, design tokens, light and dark themes, charts, and accessibility built in. It is MIT licensed (see `design-system/LICENSE.md` for the credit to AlignUI v1.2).
 
 ## What is in this repo
 - `design-system/` is the design system. Start with `design-system/README.md`.

@@ -43,7 +43,7 @@ Open UI is a neutral-first SaaS design system with one blue accent, nine semanti
 - Remix Icon only, at 24px artwork scaled to 89.96% (`.remixicon path`) inside a 20px box. Line glyphs for controls, Fill glyphs for status (info, warning, error, success, magic). No emoji.
 
 ## Components
-- `window.OpenUI` exposes 75 components (Icon plus 74 UI components) and one function, `toast()` from `components/bundle.js`; load React 18, `tokens.css`, `components/bundle.css`, then the bundle. Each component's props and do/don't rules are in `components/<Name>/README.md`.
+- `window.OpenUI` exposes 93 components (Icon plus 92 UI components) and one function, `toast()` from `components/bundle.js`; load React 18, `tokens.css`, `components/bundle.css`, then the bundle. Each component's props and do/don't rules are in `components/<Name>/README.md`.
 - Compose, do not restyle: choose a variant, mode and size from the props. Compose forms as Label, then Input, Select or Textarea, then Hint, in a 6px column.
 - Overlays (Modal, Drawer, Dropdown, Popover, CommandMenu) accept `inline` or render as panels; supply the scrim, positioning and focus trapping yourself in production.
 

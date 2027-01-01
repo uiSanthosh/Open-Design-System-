@@ -1315,6 +1315,340 @@ export interface ToasterProps {
   className?: string;
   children?: React.ReactNode;
 }
+export interface PasswordFieldProps {
+  /** Four-bar meter and a live text: Weak, Fair, Good, Strong. */
+  showStrength?: boolean;
+  /** Checklist of rules, each marked done or to do. */
+  showRules?: boolean;
+  /** Shortest length that can pass. */
+  minLength?: number;
+  /** Works like a normal input. */
+  value?: string / event;
+  /** Works like a normal input. */
+  defaultValue?: string / event;
+  /** Works like a normal input. */
+  onChange?: string / event;
+  /** Same as Input. */
+  size?: —;
+  /** Same as Input. */
+  hasError?: —;
+  /** Same as Input. */
+  disabled?: —;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface SearchFieldProps {
+  /** Runs on Enter. */
+  onSearch?: (arg: any) => void;
+  /** Runs after the clear button or Escape. */
+  onClear?: () => void;
+  /** Swaps the icon for a spinner and sets aria-busy. */
+  loading?: boolean;
+  /** A hint such as "⌘K". It is decoration only. Bind the key yourself. */
+  shortcut?: string;
+  /** Works like a normal input. */
+  value?: string / event;
+  /** Works like a normal input. */
+  defaultValue?: string / event;
+  /** Works like a normal input. */
+  onChange?: string / event;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface CopyFieldProps {
+  /** The text shown and copied. */
+  value?: string;
+  /** Hides the value and adds a show/hide button. */
+  masked?: boolean;
+  /** Button text before and after. */
+  copyLabel?: string;
+  /** Button text before and after. */
+  copiedLabel?: string;
+  /** Runs after a successful copy. */
+  onCopy?: (arg: any) => void;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface UsernameFieldProps {
+  /** Return true when the name is free. */
+  onCheck?: "(name)=>boolean" | "Promise<boolean>";
+  /** Milliseconds to wait after typing. */
+  debounce?: number;
+  /** Length rules. */
+  minLength?: number;
+  /** Length rules. */
+  maxLength?: number;
+  /** Allowed characters. */
+  pattern?: RegExp;
+  /** Shown before the name. */
+  prefix?: string;
+  /** Replaces the default rule message. */
+  invalidText?: string;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface PhoneFieldProps {
+  /** For example "+919876543210". */
+  value?: string (E.164);
+  /** For example "+919876543210". */
+  defaultValue?: string (E.164);
+  /** details: { country, dial, national, valid }. */
+  onChange?: (arg: any) => void;
+  /** ISO code of the starting country. */
+  defaultCountry?: string;
+  /** Same as Input. */
+  size?: —;
+  /** Same as Input. */
+  hasError?: —;
+  /** Same as Input. */
+  disabled?: —;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface NumberFieldProps {
+  /** null means empty. */
+  value?: "number" | "null";
+  /** null means empty. */
+  defaultValue?: "number" | "null";
+  /** Runs with the checked value. */
+  onChange?: "(number" | "null)=>void";
+  /** Limits and the size of one step. */
+  min?: number;
+  /** Limits and the size of one step. */
+  max?: number;
+  /** Limits and the size of one step. */
+  step?: number;
+  /** Digits after the point. */
+  precision?: number;
+  /** Buttons on both sides, or none. */
+  stepper?: "split" | "none";
+  /** Text inside the field, such as $ or kg. */
+  prefix?: React.ReactNode;
+  /** Text inside the field, such as $ or kg. */
+  suffix?: React.ReactNode;
+  /** When false, an empty text goes back to the last value. */
+  allowEmpty?: boolean;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface QuantityProps {
+  /** Current count. */
+  value?: number;
+  /** Current count. */
+  defaultValue?: number;
+  /** Runs on every change. */
+  onChange?: (arg: any) => void;
+  /** Limits. */
+  min?: number;
+  /** Limits. */
+  max?: number;
+  /** Limits. */
+  step?: number;
+  /** Turns minus into a trash button at the lowest value. */
+  onRemove?: () => void;
+  /** 40 / 32px. */
+  size?: "medium" | "small";
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface UnitFieldProps {
+  /** The choices. */
+  units?: (string | {value,label})[];
+  /** amount is a string so that "1." can be typed. */
+  value?: { amount, unit };
+  /** amount is a string so that "1." can be typed. */
+  defaultValue?: { amount, unit };
+  /** number is null when empty. */
+  onChange?: (arg: any) => void;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface DurationFieldProps {
+  /** Total seconds. */
+  value?: "number(seconds)" | "null";
+  /** Total seconds. */
+  defaultValue?: "number(seconds)" | "null";
+  /** Runs on every change. */
+  onChange?: "(seconds" | "null)=>void";
+  /** Which parts to show, for example ["m","s"]. */
+  units?: ("h" | "m" | "s")[];
+  /** Largest value of the first part. */
+  maxHours?: number;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface TimeFieldProps {
+  /** 24 hour text. */
+  value?: "HH:MM";
+  /** 24 hour text. */
+  defaultValue?: "HH:MM";
+  /** Empty while the time is not complete. */
+  onChange?: (arg: any) => void;
+  /** Set false for a 24 hour clock. */
+  hour12?: boolean;
+  /** Step for Up and Down on minutes. */
+  minuteStep?: number;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface DateRangeProps {
+  /** Dates. */
+  value?: { from, to } | null;
+  /** Dates. */
+  defaultValue?: { from, to } | null;
+  /** to is empty while the range is half picked. */
+  onChange?: (arg: any) => void;
+  /** Shortcuts on the left. false hides them. */
+  presets?: {label, range}[] | false;
+  /** Days outside are disabled. */
+  min?: Date;
+  /** Days outside are disabled. */
+  max?: Date;
+  /** Used for the text in the field. */
+  locale?: string;
+  /** Starts open. */
+  defaultOpen?: boolean;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface MonthPickerProps {
+  /** Chosen month. */
+  value?: "YYYY-MM" | null;
+  /** Chosen month. */
+  defaultValue?: "YYYY-MM" | null;
+  /** Runs when a month is picked. */
+  onChange?: (arg: any) => void;
+  /** Months outside are disabled. */
+  min?: "YYYY-MM";
+  /** Months outside are disabled. */
+  max?: "YYYY-MM";
+  /** Starts open. */
+  defaultOpen?: boolean;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface ComboboxProps {
+  /** The choices. */
+  options?: { value, label, description?, icon?, disabled? }[];
+  /** Chosen value. */
+  value?: "string" | "null";
+  /** Chosen value. */
+  defaultValue?: "string" | "null";
+  /** option is null for a custom value or a clear. */
+  onChange?: (arg: any) => void;
+  /** Use it to load options from a server. */
+  onInputChange?: (arg: any) => void;
+  /** Keep text that is not in the list. */
+  allowCustom?: boolean;
+  /** Spinner and "Loading…". */
+  loading?: boolean;
+  /** Your own matching. */
+  filter?: (arg: any) => boolean;
+  /** emptyText */
+  emptyText?: —;
+  /** clearable */
+  clearable?: —;
+  /** defaultOpen */
+  defaultOpen?: —;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface TagInputProps {
+  /** The tags. */
+  value?: string[];
+  /** The tags. */
+  defaultValue?: string[];
+  /** Runs on add and remove. */
+  onChange?: (arg: any) => void;
+  /** Shows a list while typing. */
+  suggestions?: string[];
+  /** Return true, or a message to show. */
+  validate?: "(tag)=>true" | "string";
+  /** Most tags allowed. */
+  max?: number;
+  /** Default is no duplicates, ignoring case. */
+  allowDuplicates?: boolean;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface InlineEditProps {
+  /** The saved text. */
+  value?: string;
+  /** The saved text. */
+  defaultValue?: string;
+  /** Throw an Error to show its message. */
+  onSave?: "(text)=>void" | "Promise";
+  /** Runs when editing is cancelled. */
+  onCancel?: () => void;
+  /** Return a message to block saving. */
+  validate?: "(text)=>string" | "undefined";
+  /** Textarea. */
+  multiline?: boolean;
+  /** When false, leaving the field cancels. */
+  saveOnBlur?: boolean;
+  /** placeholder */
+  placeholder?: —;
+  /** readOnly */
+  readOnly?: —;
+  /** disabled */
+  disabled?: —;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface ShortcutFieldProps {
+  /** For example "Ctrl+Shift+K". */
+  value?: string;
+  /** For example "Ctrl+Shift+K". */
+  defaultValue?: string;
+  /** Runs when a new shortcut is recorded or cleared. */
+  onChange?: (arg: any) => void;
+  /** Which key names to show. */
+  platform?: "auto" | "mac" | "windows";
+  /** Allow a key with no modifier (F1 to F12 are always allowed). */
+  allowSingle?: boolean;
+  /** Combos that are taken, with the name of the command. */
+  reserved?: { [combo]: label };
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface SignaturePadProps {
+  /** type is "drawn" or "typed". */
+  onChange?: (arg: any) => void;
+  /** Pad height in pixels. The width fills the space. */
+  height?: number;
+  /** Shows the Draw and Type tabs. */
+  allowType?: boolean;
+  /** Pen width. */
+  strokeWidth?: number;
+  /** Text shown while empty. */
+  placeholder?: string;
+  /** disabled */
+  disabled?: boolean;
+  /** hasError */
+  hasError?: boolean;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface VolumeControlProps {
+  /** Volume. */
+  value?: number (0 to 100);
+  /** Volume. */
+  defaultValue?: number (0 to 100);
+  /** Runs while dragging. */
+  onChange?: (arg: any) => void;
+  /** Mute state. */
+  muted?: boolean;
+  /** Mute state. */
+  defaultMuted?: boolean;
+  /** Runs when mute changes. */
+  onMutedChange?: (arg: any) => void;
+  /** Arrow key step. */
+  step?: number;
+  /** Shows the percent. */
+  showValue?: boolean;
+  className?: string;
+  children?: React.ReactNode;
+}
 declare const OpenUI: {
   Icon: React.ComponentType<IconProps>;
   Button: React.ComponentType<ButtonProps>;
@@ -1391,5 +1725,23 @@ declare const OpenUI: {
   SplitButton: React.ComponentType<SplitButtonProps>;
   UndoButton: React.ComponentType<UndoButtonProps>;
   Toaster: React.ComponentType<ToasterProps>;
+  PasswordField: React.ComponentType<PasswordFieldProps>;
+  SearchField: React.ComponentType<SearchFieldProps>;
+  CopyField: React.ComponentType<CopyFieldProps>;
+  UsernameField: React.ComponentType<UsernameFieldProps>;
+  PhoneField: React.ComponentType<PhoneFieldProps>;
+  NumberField: React.ComponentType<NumberFieldProps>;
+  Quantity: React.ComponentType<QuantityProps>;
+  UnitField: React.ComponentType<UnitFieldProps>;
+  DurationField: React.ComponentType<DurationFieldProps>;
+  TimeField: React.ComponentType<TimeFieldProps>;
+  DateRange: React.ComponentType<DateRangeProps>;
+  MonthPicker: React.ComponentType<MonthPickerProps>;
+  Combobox: React.ComponentType<ComboboxProps>;
+  TagInput: React.ComponentType<TagInputProps>;
+  InlineEdit: React.ComponentType<InlineEditProps>;
+  ShortcutField: React.ComponentType<ShortcutFieldProps>;
+  SignaturePad: React.ComponentType<SignaturePadProps>;
+  VolumeControl: React.ComponentType<VolumeControlProps>;
 };
 export default OpenUI;
