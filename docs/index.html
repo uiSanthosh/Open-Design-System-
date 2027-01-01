@@ -445,7 +445,7 @@ button,input,textarea,select{font:inherit;color:inherit}
 .oui-fbtn:hover::after,.oui-fbtn.is-hover::after{opacity:.24}
 .oui-fbtn[data-variant=neutral]{background:var(--bg-strong-950);color:var(--text-white-0);box-shadow:var(--shadow-fancy-buttons-neutral)}
 .oui-fbtn[data-variant=primary]{background:var(--primary-base);color:var(--static-white);box-shadow:var(--shadow-fancy-buttons-primary)}
-.oui-fbtn[data-variant=destructive]{background:var(--error-base);color:var(--static-white);box-shadow:var(--shadow-fancy-buttons-error)}
+.oui-fbtn[data-variant=destructive]{background:var(--error-solid);color:var(--static-white);box-shadow:0 1px 2px 0 #0e121b3d,0 0 0 1px var(--error-solid)}
 .oui-fbtn[data-variant=basic]{background:var(--bg-white-0);color:var(--text-sub-600);box-shadow:var(--shadow-fancy-buttons-stroke)}
 .oui-fbtn[data-variant=basic]::before,.oui-fbtn[data-variant=basic]::after{display:none}
 .oui-fbtn[data-variant=basic]:hover,.oui-fbtn[data-variant=basic].is-hover{background:var(--bg-weak-50);color:var(--text-strong-950);box-shadow:none}
@@ -729,7 +729,7 @@ button,input,textarea,select{font:inherit;color:inherit}
 .oui-bc{display:flex;flex-wrap:wrap;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
 .oui-bc li{display:flex;align-items:center;gap:6px;font-size:14px;line-height:20px;letter-spacing:-.006em;font-weight:500;color:var(--text-sub-600)}
 .oui-bc a{display:flex;align-items:center;gap:6px;color:inherit;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px;transition:color .2s}.oui-bc a:hover{color:var(--text-strong-950);text-decoration-color:currentColor}
-.oui-bc li[aria-current=page]{color:var(--text-strong-950)}.oui-bc .oui-bc__sep{color:var(--text-disabled-300)}.oui-bc .oui-ico{width:20px;height:20px}.oui-bc li>.oui-bc__ic{color:var(--text-sub-600)}
+.oui-bc li[aria-current=page]{color:var(--text-strong-950)}.oui-bc .oui-bc__sep{color:var(--text-soft-400)}.oui-bc .oui-ico{width:20px;height:20px}.oui-bc li>.oui-bc__ic{color:var(--text-sub-600)}
 .oui-seg{position:relative;isolation:isolate;display:grid;width:100%;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;border-radius:10px;background:var(--bg-weak-50);padding:4px}
 .oui-seg__p{position:absolute;top:4px;bottom:4px;inset-inline-start:4px;z-index:-1;border-radius:6px;background:var(--bg-white-0);box-shadow:var(--shadow-toggle-switch);transition:transform .3s cubic-bezier(.65,0,.35,1)}
 .oui-seg__b{position:relative;z-index:1;display:flex;height:28px;align-items:center;justify-content:center;gap:6px;white-space:nowrap;border:0;border-radius:6px;background:none;padding:0 4px;font-size:14px;line-height:20px;letter-spacing:-.006em;font-weight:500;color:var(--text-soft-400);cursor:pointer;outline:none;transition:color .3s ease-out}
@@ -1228,7 +1228,7 @@ button,input,textarea,select{font:inherit;color:inherit}
 .oui-mp__h{display:flex;align-items:center;justify-content:space-between;padding:0 0 8px;font-weight:500;font-size:14px;line-height:20px;color:var(--text-strong-950)}
 .oui-mp__g{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
 .oui-mp__m{height:36px;border:0;border-radius:8px;background:transparent;color:var(--text-strong-950);font:inherit;font-size:14px;cursor:pointer}
-.oui-mp__m:hover:not(:disabled){background:var(--bg-weak-50)}
+.oui-mp__m:hover:not(:disabled):not([aria-pressed=true]){background:var(--bg-weak-50)}
 .oui-mp__m[data-today=true]{box-shadow:inset 0 0 0 1px var(--stroke-sub-300)}
 .oui-mp__m[aria-pressed=true]{background:var(--bg-strong-950);color:var(--text-white-0);font-weight:500}
 .oui-mp__m:disabled{color:var(--text-disabled-300);cursor:not-allowed}
@@ -1365,52 +1365,52 @@ button,input,textarea,select{font:inherit;color:inherit}
 .oui-btn[data-variant=error][data-mode=ghost]:focus-visible,.oui-btn[data-variant=error][data-mode=ghost].is-focus{background:var(--bg-white-0);--oui-ring:var(--error-base);box-shadow:var(--shadow-button-error-focus)}
 .oui-badge[data-variant=filled][data-color=gray]{background:var(--gray-solid)}
 .oui-badge[data-variant=light][data-color=gray]{background:var(--faded-light);color:var(--faded-dark)}
-.oui-badge[data-variant=lighter][data-color=gray]{background:var(--faded-lighter);color:var(--faded-base)}
-.oui-badge[data-variant=stroke][data-color=gray]{color:var(--faded-base)}
+.oui-badge[data-variant=lighter][data-color=gray]{background:var(--faded-lighter);color:var(--faded-dark)}
+.oui-badge[data-variant=stroke][data-color=gray]{color:var(--faded-dark)}
 .oui-badge[data-variant=filled][data-color=blue]{background:var(--information-base)}
 .oui-badge[data-variant=light][data-color=blue]{background:var(--information-light);color:var(--information-dark)}
-.oui-badge[data-variant=lighter][data-color=blue]{background:var(--information-lighter);color:var(--information-base)}
-.oui-badge[data-variant=stroke][data-color=blue]{color:var(--information-base)}
+.oui-badge[data-variant=lighter][data-color=blue]{background:var(--information-lighter);color:var(--information-dark)}
+.oui-badge[data-variant=stroke][data-color=blue]{color:var(--information-dark)}
 .oui-badge[data-variant=filled][data-color=orange]{background:var(--warning-base)}
 .oui-badge[data-variant=filled][data-color=orange]{background:var(--orange-800)}
 .oui-badge[data-variant=light][data-color=orange]{background:var(--warning-light);color:var(--warning-dark)}
-.oui-badge[data-variant=lighter][data-color=orange]{background:var(--warning-lighter);color:var(--warning-base)}
-.oui-badge[data-variant=stroke][data-color=orange]{color:var(--warning-base)}
+.oui-badge[data-variant=lighter][data-color=orange]{background:var(--warning-lighter);color:var(--warning-dark)}
+.oui-badge[data-variant=stroke][data-color=orange]{color:var(--warning-dark)}
 .oui-badge[data-variant=filled][data-color=red]{background:var(--error-base)}
 .oui-badge[data-variant=filled][data-color=red]{background:var(--red-700)}
 .oui-badge[data-variant=light][data-color=red]{background:var(--error-light);color:var(--error-dark)}
-.oui-badge[data-variant=lighter][data-color=red]{background:var(--error-lighter);color:var(--error-base)}
-.oui-badge[data-variant=stroke][data-color=red]{color:var(--error-base)}
+.oui-badge[data-variant=lighter][data-color=red]{background:var(--error-lighter);color:var(--error-dark)}
+.oui-badge[data-variant=stroke][data-color=red]{color:var(--error-dark)}
 .oui-badge[data-variant=filled][data-color=green]{background:var(--success-base)}
 .oui-badge[data-variant=filled][data-color=green]{background:var(--green-800)}
 .oui-badge[data-variant=light][data-color=green]{background:var(--success-light);color:var(--success-dark)}
-.oui-badge[data-variant=lighter][data-color=green]{background:var(--success-lighter);color:var(--success-base)}
-.oui-badge[data-variant=stroke][data-color=green]{color:var(--success-base)}
+.oui-badge[data-variant=lighter][data-color=green]{background:var(--success-lighter);color:var(--success-dark)}
+.oui-badge[data-variant=stroke][data-color=green]{color:var(--success-dark)}
 .oui-badge[data-variant=filled][data-color=yellow]{background:var(--away-base)}
 .oui-badge[data-variant=filled][data-color=yellow]{background:var(--yellow-600);color:#171717}
 .oui-badge[data-variant=light][data-color=yellow]{background:var(--away-light);color:var(--away-dark)}
-.oui-badge[data-variant=lighter][data-color=yellow]{background:var(--away-lighter);color:var(--away-base)}
-.oui-badge[data-variant=stroke][data-color=yellow]{color:var(--away-base)}
+.oui-badge[data-variant=lighter][data-color=yellow]{background:var(--away-lighter);color:var(--away-dark)}
+.oui-badge[data-variant=stroke][data-color=yellow]{color:var(--away-dark)}
 .oui-badge[data-variant=filled][data-color=purple]{background:var(--feature-base)}
 .oui-badge[data-variant=filled][data-color=purple]{background:var(--purple-600)}
 .oui-badge[data-variant=light][data-color=purple]{background:var(--feature-light);color:var(--feature-dark)}
-.oui-badge[data-variant=lighter][data-color=purple]{background:var(--feature-lighter);color:var(--feature-base)}
-.oui-badge[data-variant=stroke][data-color=purple]{color:var(--feature-base)}
+.oui-badge[data-variant=lighter][data-color=purple]{background:var(--feature-lighter);color:var(--feature-dark)}
+.oui-badge[data-variant=stroke][data-color=purple]{color:var(--feature-dark)}
 .oui-badge[data-variant=filled][data-color=sky]{background:var(--verified-base)}
 .oui-badge[data-variant=filled][data-color=sky]{background:var(--sky-800)}
 .oui-badge[data-variant=light][data-color=sky]{background:var(--verified-light);color:var(--verified-dark)}
-.oui-badge[data-variant=lighter][data-color=sky]{background:var(--verified-lighter);color:var(--verified-base)}
-.oui-badge[data-variant=stroke][data-color=sky]{color:var(--verified-base)}
+.oui-badge[data-variant=lighter][data-color=sky]{background:var(--verified-lighter);color:var(--verified-dark)}
+.oui-badge[data-variant=stroke][data-color=sky]{color:var(--verified-dark)}
 .oui-badge[data-variant=filled][data-color=pink]{background:var(--highlighted-base)}
 .oui-badge[data-variant=filled][data-color=pink]{background:var(--pink-700)}
 .oui-badge[data-variant=light][data-color=pink]{background:var(--highlighted-light);color:var(--highlighted-dark)}
-.oui-badge[data-variant=lighter][data-color=pink]{background:var(--highlighted-lighter);color:var(--highlighted-base)}
-.oui-badge[data-variant=stroke][data-color=pink]{color:var(--highlighted-base)}
+.oui-badge[data-variant=lighter][data-color=pink]{background:var(--highlighted-lighter);color:var(--highlighted-dark)}
+.oui-badge[data-variant=stroke][data-color=pink]{color:var(--highlighted-dark)}
 .oui-badge[data-variant=filled][data-color=teal]{background:var(--stable-base)}
 .oui-badge[data-variant=filled][data-color=teal]{background:var(--teal-800)}
 .oui-badge[data-variant=light][data-color=teal]{background:var(--stable-light);color:var(--stable-dark)}
-.oui-badge[data-variant=lighter][data-color=teal]{background:var(--stable-lighter);color:var(--stable-base)}
-.oui-badge[data-variant=stroke][data-color=teal]{color:var(--stable-base)}
+.oui-badge[data-variant=lighter][data-color=teal]{background:var(--stable-lighter);color:var(--stable-dark)}
+.oui-badge[data-variant=stroke][data-color=teal]{color:var(--stable-dark)}
 .oui-alert[data-variant=filled][data-status=error]{background:var(--error-solid)}
 .oui-alert[data-variant=light][data-status=error]{background:var(--error-light)}
 .oui-alert[data-variant=lighter][data-status=error]{background:var(--error-lighter)}

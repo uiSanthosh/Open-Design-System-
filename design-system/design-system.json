@@ -29,8 +29,8 @@
   },
   "lastChange": {
     "by": "Sandy",
-    "at": "2027-01-01T15:39:18Z",
+    "at": "2027-01-01T17:02:58Z",
     "via": "Claude chat",
-    "note": "QA fixes: scroll lock for Drawer and Modal, popups stay on screen, touch tooltips on charts, even chart axis labels, thinner bars, donut legend percent, focus ring on tabs, bigger tap targets for Switch and dismiss buttons, mobile date picker, new menu icon."
+    "note": "Colour review: darker text for light-mode Badge lighter and stroke, Fancy destructive button contrast, Breadcrumb separator, selected month stays filled on hover."
   }
 }
