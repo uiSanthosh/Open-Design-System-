@@ -1033,6 +1033,264 @@ export interface StatTileProps {
   className?: string;
   children?: React.ReactNode;
 }
+export interface CopyButtonProps {
+  /** The text to copy. A function is called at click time. */
+  value?: "string" | "()=>string";
+  /** Text before and after copying. */
+  label?: string;
+  /** Text before and after copying. */
+  copiedLabel?: string;
+  /** Square button. The label becomes the aria-label. */
+  iconOnly?: boolean;
+  /** Milliseconds to show the Copied state. */
+  timeout?: number;
+  /** Runs after a successful copy. */
+  onCopy?: (arg: any) => void;
+  /** Same values as Button. */
+  variant?: Button props;
+  /** Same values as Button. */
+  mode?: Button props;
+  /** Same values as Button. */
+  size?: Button props;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface DownloadButtonProps {
+  /** Starts a browser download. */
+  href?: string;
+  /** Starts a browser download. */
+  filename?: string;
+  /** Runs on click. The button stays in the downloading state until a returned promise finishes. */
+  onDownload?: "()=>void" | "Promise";
+  /** Control the state yourself. */
+  status?: "idle" | "downloading" | "done";
+  /** Control the state yourself. */
+  defaultStatus?: "idle" | "downloading" | "done";
+  /** 0 to 100. Shows a percent and a bar. */
+  progress?: number;
+  /** Text for each state. */
+  label?: string;
+  /** Text for each state. */
+  loadingLabel?: string;
+  /** Text for each state. */
+  doneLabel?: string;
+  /** Milliseconds before done returns to idle. 0 keeps it. */
+  resetAfter?: number;
+  /** Same values as Button. */
+  variant?: Button props;
+  /** Same values as Button. */
+  mode?: Button props;
+  /** Same values as Button. */
+  size?: Button props;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface FollowButtonProps {
+  /** Controlled or starting state. */
+  following?: boolean;
+  /** Controlled or starting state. */
+  defaultFollowing?: boolean;
+  /** Runs when the state flips. */
+  onChange?: (arg: any) => void;
+  /** Text for each state. */
+  followLabel?: string;
+  /** Text for each state. */
+  followingLabel?: string;
+  /** Text for each state. */
+  unfollowLabel?: string;
+  /** Button height. */
+  size?: "medium" | "small" | "xsmall";
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface HoldButtonProps {
+  /** Milliseconds to hold. */
+  duration?: number;
+  /** Runs when the hold finishes. */
+  onConfirm?: () => void;
+  /** Runs when the person lets go early. */
+  onCancel?: () => void;
+  /** Button text. The label is also the aria-label. */
+  label?: string;
+  /** Button text. The label is also the aria-label. */
+  doneLabel?: string;
+  /** Milliseconds before the Done state resets. 0 keeps it. */
+  resetAfter?: number;
+  /** Use error for deleting. */
+  variant?: "primary" | "error" | "neutral";
+  /** Button height and disabled state. */
+  size?: ;
+  /** Button height and disabled state. */
+  disabled?: ;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface LikeButtonProps {
+  /** Controlled or starting state. */
+  liked?: boolean;
+  /** Controlled or starting state. */
+  defaultLiked?: boolean;
+  /** Total likes. Leave it out to show only the heart. */
+  count?: number;
+  /** Runs when the state flips. */
+  onChange?: (arg: any) => void;
+  /** The aria-label, plus the count. */
+  label?: string;
+  /** 36 or 40px tall. */
+  size?: "small" | "medium";
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface PlayButtonProps {
+  /** Controlled or starting state. */
+  playing?: boolean;
+  /** Controlled or starting state. */
+  defaultPlaying?: boolean;
+  /** Runs when you press it. */
+  onChange?: (arg: any) => void;
+  /** 0 to 100. Draws the ring. */
+  progress?: number;
+  /** 32, 40 or 56px. */
+  size?: "small" | "medium" | "large";
+  /** Look. */
+  mode?: "filled" | "stroke" | "primary";
+  /** Accessible names. */
+  playLabel?: string;
+  /** Accessible names. */
+  pauseLabel?: string;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface RefreshButtonProps {
+  /** Runs on click. A returned promise sets the spinning state. */
+  onRefresh?: "()=>void" | "Promise";
+  /** Control the spinning state yourself. */
+  loading?: boolean;
+  /** Add text. Without it the button is icon-only and the aria-label is "Refresh". */
+  label?: string;
+  /** Same values as Button. */
+  variant?: Button props;
+  /** Same values as Button. */
+  mode?: Button props;
+  /** Same values as Button. */
+  size?: Button props;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface SendButtonProps {
+  /** Runs on click. */
+  onSend?: "()=>void" | "Promise";
+  /** Control the state yourself. */
+  status?: "idle" | "sending" | "sent";
+  /** Control the state yourself. */
+  defaultStatus?: "idle" | "sending" | "sent";
+  /** Text for each state. */
+  label?: string;
+  /** Text for each state. */
+  sendingLabel?: string;
+  /** Text for each state. */
+  sentLabel?: string;
+  /** Milliseconds before Sent returns to idle. 0 keeps it. */
+  resetAfter?: number;
+  /** Same values as Button. */
+  variant?: Button props;
+  /** Same values as Button. */
+  mode?: Button props;
+  /** Same values as Button. */
+  size?: Button props;
+  /** Same values as Button. */
+  disabled?: Button props;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface SlideToConfirmProps {
+  /** Runs when the handle reaches the end. */
+  onConfirm?: () => void;
+  /** Track text. The label is also the aria-label. */
+  label?: string;
+  /** Track text. The label is also the aria-label. */
+  confirmedLabel?: string;
+  /** How far (0 to 1) counts as the end when you let go. */
+  threshold?: number;
+  /** Milliseconds before it slides back after confirming. 0 keeps it. */
+  resetAfter?: number;
+  /** Handle color. */
+  variant?: "primary" | "error" | "neutral";
+  /** Blocks dragging. */
+  disabled?: boolean;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface SortButtonProps {
+  /** Controlled or starting state. */
+  direction?: "none" | "asc" | "desc";
+  /** Controlled or starting state. */
+  defaultDirection?: "none" | "asc" | "desc";
+  /** Runs with the new direction. */
+  onChange?: (arg: any) => void;
+  /** Button text and the start of the aria-label. */
+  label?: string;
+  /** Include the not sorted step in the cycle. */
+  allowNone?: boolean;
+  /** Same values as Button. */
+  variant?: Button props;
+  /** Same values as Button. */
+  mode?: Button props;
+  /** Same values as Button. */
+  size?: Button props;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface SplitButtonProps {
+  /** Main button label. */
+  children?: React.ReactNode;
+  /** Menu items: label, icon, shortcut, disabled, divider. */
+  items?: Dropdown items;
+  /** Runs for the main button. */
+  onClick?: () => void;
+  /** Runs when a menu item is picked. */
+  onSelect?: (arg: any) => void;
+  /** Same values as Button. */
+  variant?: Button props;
+  /** Same values as Button. */
+  mode?: Button props;
+  /** Same values as Button. */
+  size?: Button props;
+  /** Blocks both parts. */
+  loading?: boolean;
+  /** Blocks both parts. */
+  disabled?: boolean;
+  /** aria-label of the arrow. */
+  menuLabel?: string;
+  /** Menu position and width. */
+  align?: "start" | "end" / number;
+  /** Menu position and width. */
+  menuWidth?: "start" | "end" / number;
+  className?: string;
+  children?: React.ReactNode;
+}
+export interface UndoButtonProps {
+  /** Runs on click or on the hotkey. */
+  onUndo?: () => void;
+  /** Shows the countdown ring and calls onExpire after this time. */
+  seconds?: number;
+  /** Runs when time runs out. */
+  onExpire?: () => void;
+  /** Button text. */
+  label?: string;
+  /** Shows a key hint, for example "⌘Z". Display only. */
+  shortcut?: string;
+  /** Listen for Ctrl or Cmd + Z. */
+  hotkey?: boolean;
+  /** Same values as Button. */
+  variant?: Button props;
+  /** Same values as Button. */
+  mode?: Button props;
+  /** Same values as Button. */
+  size?: Button props;
+  className?: string;
+  children?: React.ReactNode;
+}
 export interface ToasterProps {
   /** Where the stack sits. */
   Toasterposition?: "top-left" | "top-center" | "top-right" | "bottom-left" | "bottom-center" | "bottom-right";
@@ -1120,6 +1378,18 @@ declare const OpenUI: {
   EmptyState: React.ComponentType<EmptyStateProps>;
   Card: React.ComponentType<CardProps>;
   StatTile: React.ComponentType<StatTileProps>;
+  CopyButton: React.ComponentType<CopyButtonProps>;
+  DownloadButton: React.ComponentType<DownloadButtonProps>;
+  FollowButton: React.ComponentType<FollowButtonProps>;
+  HoldButton: React.ComponentType<HoldButtonProps>;
+  LikeButton: React.ComponentType<LikeButtonProps>;
+  PlayButton: React.ComponentType<PlayButtonProps>;
+  RefreshButton: React.ComponentType<RefreshButtonProps>;
+  SendButton: React.ComponentType<SendButtonProps>;
+  SlideToConfirm: React.ComponentType<SlideToConfirmProps>;
+  SortButton: React.ComponentType<SortButtonProps>;
+  SplitButton: React.ComponentType<SplitButtonProps>;
+  UndoButton: React.ComponentType<UndoButtonProps>;
   Toaster: React.ComponentType<ToasterProps>;
 };
 export default OpenUI;

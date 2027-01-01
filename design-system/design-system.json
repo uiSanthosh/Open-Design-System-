@@ -29,8 +29,8 @@
   },
   "lastChange": {
     "by": "Sandy",
-    "at": "2026-12-30T07:06:56Z",
+    "at": "2027-01-01T12:12:08Z",
     "via": "Claude chat",
-    "note": "Full review fixes: props and refs pass through on all components, aria-invalid and Select name/id, Datepicker and Rating ARIA, AA contrast tokens, RTL support, small-screen rules"
+    "note": "Added 12 action buttons: CopyButton, DownloadButton, FollowButton, HoldButton, LikeButton, PlayButton, RefreshButton, SendButton, SlideToConfirm, SortButton, SplitButton, UndoButton. Now 75 components."
   }
 }

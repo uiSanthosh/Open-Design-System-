@@ -1,0 +1,96 @@
+<!-- @dsCard group="Dark mode check" height=2470 width=1100 subtitle="8 components in dark, auto-scanned" page -->
+<title>DarkActions2</title>
+<style>html,body{margin:0;background:var(--bg-white-0)}body{padding:0}#root{padding:24px 24px 40px;color:var(--text-strong-950);font-family:var(--font-sans)}
+.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.col{display:flex;flex-direction:column;gap:16px}.cap{font-size:12px;line-height:16px;color:var(--text-sub-600);margin-bottom:8px}
+.dk-h{display:flex;align-items:center;gap:12px;margin:0 0 20px;padding:12px 16px;border-radius:12px;background:var(--bg-weak-50);font-size:14px;line-height:20px;color:var(--text-sub-600)}.dk-h b{color:var(--text-strong-950);font-weight:500}
+.dk-s{position:relative;margin:0 0 28px;padding-top:16px;border-top:1px solid var(--stroke-soft-200)}
+.dk-t{display:flex;align-items:center;gap:10px;margin:0 0 16px;font-size:14px;line-height:20px;font-weight:500;color:var(--text-strong-950)}
+.dk-st{display:inline-flex;height:20px;align-items:center;border-radius:9999px;padding:0 8px;font-size:12px;font-weight:500;background:var(--bg-weak-50);color:var(--text-sub-600)}.dk-st[data-ok=true]{background:var(--success-lighter);color:var(--success-base)}.dk-st[data-ok=false]{background:var(--error-lighter);color:var(--error-base)}
+.dk-box{position:relative;transform:translateZ(0);overflow:hidden}
+.dk-note{margin:6px 0 0;font-size:12px;line-height:16px;color:var(--error-base);font-family:var(--font-mono)}</style><div id="root"></div>
+<script>document.documentElement.setAttribute('data-theme','dark');</script>
+<script>(function(){const { Icon, Button, ButtonGroup, CompactButton, FancyButton, LinkButton, Avatar, AvatarGroup, AvatarGroupCompact, Badge, Banner, DataTable, Divider, Kbd, ProgressBar, ProgressCircle, Rating, StatusBadge, Tag, Alert, Notification, Toast, Tooltip, Label, Hint, Input, Textarea, Checkbox, Radio, Switch, Slider, Select, DigitInput, FileUpload, FileFormatIcon, ColorPicker, Datepicker, Accordion, Breadcrumb, SegmentedControl, TabMenuHorizontal, TabMenuVertical, DotStepper, HorizontalStepper, VerticalStepper, Pagination, Modal, Drawer, Dropdown, Popover, CommandMenu, LineChart, AreaChart, BarChart, DonutChart, Sparkline, Spinner, Skeleton, EmptyState, Card, StatTile, SocialButton, Toaster, CopyButton, DownloadButton, FollowButton, HoldButton, LikeButton, PlayButton, RefreshButton, SendButton, SlideToConfirm, SortButton, SplitButton, UndoButton, toast } = window.OpenUI;
+const Cap = ({ children }) => /* @__PURE__ */ React.createElement("div", { className: "cap" }, children);
+const S0 = () => {
+  return /* @__PURE__ */ React.createElement("div", { className: "col" }, /* @__PURE__ */ React.createElement("div", { className: "row" }, /* @__PURE__ */ React.createElement(LikeButton, { count: 128 }), /* @__PURE__ */ React.createElement(LikeButton, { defaultLiked: true, count: 1240 }), /* @__PURE__ */ React.createElement(LikeButton, null), /* @__PURE__ */ React.createElement(LikeButton, { size: "medium", count: 3 })));
+};
+const S1 = () => {
+  return /* @__PURE__ */ React.createElement("div", { className: "col" }, /* @__PURE__ */ React.createElement("div", { className: "row", style: { gap: 24 } }, /* @__PURE__ */ React.createElement(PlayButton, { size: "small" }), /* @__PURE__ */ React.createElement(PlayButton, null), /* @__PURE__ */ React.createElement(PlayButton, { size: "large", mode: "primary" }), /* @__PURE__ */ React.createElement(PlayButton, { mode: "stroke", defaultPlaying: true, progress: 64 }), /* @__PURE__ */ React.createElement(PlayButton, { size: "large", defaultPlaying: true, progress: 30 })));
+};
+const S2 = () => {
+  return /* @__PURE__ */ React.createElement("div", { className: "col" }, /* @__PURE__ */ React.createElement("div", { className: "row" }, /* @__PURE__ */ React.createElement(RefreshButton, { onRefresh: () => new Promise((r) => setTimeout(r, 1500)) }), /* @__PURE__ */ React.createElement(RefreshButton, { label: "Refresh", onRefresh: () => new Promise((r) => setTimeout(r, 1500)) }), /* @__PURE__ */ React.createElement(RefreshButton, { loading: true, label: "Refreshing" }), /* @__PURE__ */ React.createElement(RefreshButton, { size: "xsmall", mode: "ghost" })));
+};
+const S3 = () => {
+  return /* @__PURE__ */ React.createElement("div", { className: "col" }, /* @__PURE__ */ React.createElement("div", { className: "row" }, /* @__PURE__ */ React.createElement(SendButton, { onSend: () => new Promise((r) => setTimeout(r, 1400)) }), /* @__PURE__ */ React.createElement(SendButton, { mode: "stroke", variant: "neutral", label: "Send message", size: "small" }), /* @__PURE__ */ React.createElement(SendButton, { disabled: true })), /* @__PURE__ */ React.createElement("div", { className: "row" }, /* @__PURE__ */ React.createElement(SendButton, { status: "sending" }), /* @__PURE__ */ React.createElement(SendButton, { status: "sent" })));
+};
+const S4 = () => {
+  return /* @__PURE__ */ React.createElement("div", { className: "col", style: { gap: 16, maxWidth: 340 } }, /* @__PURE__ */ React.createElement(SlideToConfirm, { label: "Slide to pay \u20B91,899" }), /* @__PURE__ */ React.createElement(SlideToConfirm, { variant: "error", label: "Slide to delete" }), /* @__PURE__ */ React.createElement(SlideToConfirm, { variant: "neutral", label: "Slide to unlock" }), /* @__PURE__ */ React.createElement(SlideToConfirm, { disabled: true, label: "Slide to confirm" }));
+};
+const S5 = () => {
+  return /* @__PURE__ */ React.createElement("div", { className: "col" }, /* @__PURE__ */ React.createElement("div", { className: "row" }, /* @__PURE__ */ React.createElement(SortButton, { label: "Name" }), /* @__PURE__ */ React.createElement(SortButton, { label: "Price", defaultDirection: "asc" }), /* @__PURE__ */ React.createElement(SortButton, { label: "Date", defaultDirection: "desc" }), /* @__PURE__ */ React.createElement(SortButton, { label: "Rating", allowNone: false, defaultDirection: "desc", mode: "ghost" })));
+};
+const S6 = () => {
+  return /* @__PURE__ */ React.createElement("div", { className: "col", style: { minHeight: 260 } }, /* @__PURE__ */ React.createElement("div", { className: "row" }, /* @__PURE__ */ React.createElement(SplitButton, { items: [{ label: "Save as draft", icon: "file-line" }, { label: "Schedule send", icon: "time-line" }, { divider: true }, { label: "Discard", icon: "delete-bin-line" }] }, "Publish"), /* @__PURE__ */ React.createElement(SplitButton, { mode: "stroke", variant: "neutral", size: "small", items: [{ label: "Download PDF", icon: "download-2-line" }, { label: "Download CSV", icon: "download-2-line" }] }, "Export")));
+};
+const S7 = () => {
+  return /* @__PURE__ */ React.createElement("div", { className: "col" }, /* @__PURE__ */ React.createElement("div", { className: "row" }, /* @__PURE__ */ React.createElement(UndoButton, null), /* @__PURE__ */ React.createElement(UndoButton, { seconds: 8, shortcut: "\u2318Z" }), /* @__PURE__ */ React.createElement(UndoButton, { mode: "stroke", label: "Undo archive" }), /* @__PURE__ */ React.createElement(UndoButton, { variant: "primary", mode: "lighter", seconds: 8 })));
+};
+const App = () => /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "dk-h", id: "dk-sum" }, "Scanning dark mode\u2026"), /* @__PURE__ */ React.createElement("section", { className: "dk-s", "data-name": "LikeButton" }, /* @__PURE__ */ React.createElement("h3", { className: "dk-t" }, "LikeButton", /* @__PURE__ */ React.createElement("span", { className: "dk-st" }, "scanning")), /* @__PURE__ */ React.createElement("div", { className: "dk-box", style: { minHeight: 190 } }, /* @__PURE__ */ React.createElement(S0, null))), /* @__PURE__ */ React.createElement("section", { className: "dk-s", "data-name": "PlayButton" }, /* @__PURE__ */ React.createElement("h3", { className: "dk-t" }, "PlayButton", /* @__PURE__ */ React.createElement("span", { className: "dk-st" }, "scanning")), /* @__PURE__ */ React.createElement("div", { className: "dk-box", style: { minHeight: 220 } }, /* @__PURE__ */ React.createElement(S1, null))), /* @__PURE__ */ React.createElement("section", { className: "dk-s", "data-name": "RefreshButton" }, /* @__PURE__ */ React.createElement("h3", { className: "dk-t" }, "RefreshButton", /* @__PURE__ */ React.createElement("span", { className: "dk-st" }, "scanning")), /* @__PURE__ */ React.createElement("div", { className: "dk-box", style: { minHeight: 190 } }, /* @__PURE__ */ React.createElement(S2, null))), /* @__PURE__ */ React.createElement("section", { className: "dk-s", "data-name": "SendButton" }, /* @__PURE__ */ React.createElement("h3", { className: "dk-t" }, "SendButton", /* @__PURE__ */ React.createElement("span", { className: "dk-st" }, "scanning")), /* @__PURE__ */ React.createElement("div", { className: "dk-box", style: { minHeight: 200 } }, /* @__PURE__ */ React.createElement(S3, null))), /* @__PURE__ */ React.createElement("section", { className: "dk-s", "data-name": "SlideToConfirm" }, /* @__PURE__ */ React.createElement("h3", { className: "dk-t" }, "SlideToConfirm", /* @__PURE__ */ React.createElement("span", { className: "dk-st" }, "scanning")), /* @__PURE__ */ React.createElement("div", { className: "dk-box", style: { minHeight: 260 } }, /* @__PURE__ */ React.createElement(S4, null))), /* @__PURE__ */ React.createElement("section", { className: "dk-s", "data-name": "SortButton" }, /* @__PURE__ */ React.createElement("h3", { className: "dk-t" }, "SortButton", /* @__PURE__ */ React.createElement("span", { className: "dk-st" }, "scanning")), /* @__PURE__ */ React.createElement("div", { className: "dk-box", style: { minHeight: 190 } }, /* @__PURE__ */ React.createElement(S5, null))), /* @__PURE__ */ React.createElement("section", { className: "dk-s", "data-name": "SplitButton" }, /* @__PURE__ */ React.createElement("h3", { className: "dk-t" }, "SplitButton", /* @__PURE__ */ React.createElement("span", { className: "dk-st" }, "scanning")), /* @__PURE__ */ React.createElement("div", { className: "dk-box", style: { minHeight: 330 } }, /* @__PURE__ */ React.createElement(S6, null))), /* @__PURE__ */ React.createElement("section", { className: "dk-s", "data-name": "UndoButton" }, /* @__PURE__ */ React.createElement("h3", { className: "dk-t" }, "UndoButton", /* @__PURE__ */ React.createElement("span", { className: "dk-st" }, "scanning")), /* @__PURE__ */ React.createElement("div", { className: "dk-box", style: { minHeight: 230 } }, /* @__PURE__ */ React.createElement(S7, null))));
+ReactDOM.createRoot(document.getElementById("root")).render(/* @__PURE__ */ React.createElement(App, null));
+})();</script>
+<script>
+(function(){
+  var RESULT=window.__dark={cards:{},sections:{}};
+  function rgb(c){var m=/rgba?\(([^)]+)\)/.exec(c);if(!m)return null;var p=m[1].split(/[ ,\/]+/).filter(Boolean).map(Number);return {r:p[0],g:p[1],b:p[2],a:p.length>3?p[3]:1};}
+  function over(f,b){var a=f.a;return {r:f.r*a+b.r*(1-a),g:f.g*a+b.g*(1-a),b:f.b*a+b.b*(1-a),a:1};}
+  function lum(c){var f=function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);};return 0.2126*f(c.r)+0.7152*f(c.g)+0.0722*f(c.b);}
+  function ratio(a,b){var x=lum(a),y=lum(b);return (Math.max(x,y)+0.05)/(Math.min(x,y)+0.05);}
+  function bgOf(el,root){var stack=[];for(var n=el;n&&n!==document.documentElement;n=n.parentElement){var c=rgb(getComputedStyle(n).backgroundColor);if(c&&c.a>0){stack.push(c);if(c.a>=1)break;}}
+    var base=rgb(getComputedStyle(root).backgroundColor)||{r:0,g:0,b:0,a:1};if(base.a<1)base=over(base,{r:0,g:0,b:0,a:1});
+    for(var i=stack.length-1;i>=0;i--)base=over(stack[i],base);return base;}
+  function tok(name){var d=document.createElement('i');d.style.color='var('+name+')';document.body.appendChild(d);var c=rgb(getComputedStyle(d).color);d.remove();return c;}
+  function same(a,b){return a&&b&&Math.abs(a.r-b.r)<2&&Math.abs(a.g-b.g)<2&&Math.abs(a.b-b.b)<2;}
+  function scanBox(box){
+    var root=document.getElementById('root');
+    var strongBg=tok('--bg-strong-950');var soft=tok('--text-soft-400'),dis=tok('--text-disabled-300'),sub=tok('--text-sub-600'),white=tok('--static-white');
+    var low=[],byDesign=0,whites=[],n=0;
+    var els=box.querySelectorAll('*');
+    for(var i=0;i<els.length;i++){var el=els[i];var cs=getComputedStyle(el);
+      if(cs.display==='none'||cs.visibility==='hidden'||+cs.opacity===0)continue;
+      var r=el.getBoundingClientRect();if(r.width<1||r.height<1)continue;
+      // leftover pure-white fills (static-white is allowed on thumbs, dots and primary icons)
+      var bg=rgb(cs.backgroundColor);
+      if(bg&&bg.a>0.95&&bg.r>=253&&bg.g>=253&&bg.b>=253&&!same(bg,strongBg)){var cl=(typeof el.className==='string'?el.className:'');if(!/oui-(sw__h|sl__th|cp__k|dot|badge|btn|fbtn|alert|banner|tabv__ck|avatar|pl__|prog)/.test(cl)&&!el.closest('[data-variant=filled],[data-variant=primary],.oui-btn,.oui-fbtn,.oui-avatar,.oui-cp'))whites.push((el.tagName.toLowerCase())+(cl?'.'+cl.split(' ')[0]:''));}
+      var own='';for(var k=0;k<el.childNodes.length;k++)if(el.childNodes[k].nodeType===3)own+=el.childNodes[k].textContent;
+      if(!own.trim())continue;n++;
+      if(el.closest('[disabled],[aria-disabled=true],[data-disabled=true]'))continue;
+      var fg=rgb(cs.color);if(!fg)continue;
+      if(same(fg,soft)||same(fg,dis)){byDesign++;continue;}
+      var b=bgOf(el,root);var f=fg.a<1?over(fg,b):fg;var q=ratio(f,b);
+      var fs=parseFloat(cs.fontSize),big=fs>=24||(fs>=18.66&&+cs.fontWeight>=700);
+      if(q<(big?3:4.5))low.push({el:el,a:[el.getAttribute('data-variant'),el.getAttribute('data-color')||el.getAttribute('data-status')||el.getAttribute('data-type')].filter(Boolean).join('/'),fg:cs.color,t:own.trim().slice(0,30),ratio:Math.round(q*100)/100,tag:el.tagName.toLowerCase()+(typeof el.className==='string'&&el.className?'.'+el.className.split(' ')[0]:'')});
+    }
+    return {texts:n,low:low,byDesign:byDesign,whites:Array.from(new Set(whites))};
+  }
+  function run(){
+    var root=document.getElementById('root');var secs=[].slice.call(document.querySelectorAll('.dk-s'));
+    var per=secs.map(function(sec){return {sec:sec,name:sec.getAttribute('data-name'),res:scanBox(sec.querySelector('.dk-box'))};});
+    // second pass: the same elements in light theme. Colours that are just as low there are brand colours, not dark-mode bugs.
+    document.documentElement.setAttribute('data-theme','light');
+    per.forEach(function(x){x.res.low.forEach(function(l){var el=l.el;var b=bgOf(el,root);var fg=rgb(getComputedStyle(el).color);var f=fg.a<1?over(fg,b):fg;l.light=Math.round(ratio(f,b)*100)/100;});});
+    document.documentElement.setAttribute('data-theme','dark');
+    var tot={low:0,same:0,whites:0,texts:0,byDesign:0};
+    per.forEach(function(x){var res=x.res;var dk=[],same=[];res.low.forEach(function(l){delete l.el;(l.light<=l.ratio+0.15?same:dk).push(l);});
+      res.low=dk;res.same=same;RESULT.sections[x.name]=res;
+      tot.low+=dk.length;tot.same+=same.length;tot.whites+=res.whites.length;tot.texts+=res.texts;tot.byDesign+=res.byDesign;
+      var st=x.sec.querySelector('.dk-st');var bad=dk.length+res.whites.length;
+      st.textContent=bad?bad+' to fix':(same.length?'OK · '+same.length+' same as light':'OK');st.setAttribute('data-ok',bad?'false':'true');
+      if(bad){var p=document.createElement('p');p.className='dk-note';p.textContent=dk.slice(0,3).map(function(q){return q.tag+' "'+q.t+'" '+q.ratio+':1 (light '+q.light+')';}).concat(res.whites.slice(0,3).map(function(q){return 'white fill '+q;})).join('  ·  ');x.sec.appendChild(p);}
+    });
+    RESULT.cards[document.title||'card']=tot;
+    var h=document.getElementById('dk-sum');var fix=tot.low+tot.whites;
+    if(h)h.innerHTML='<b>'+(fix===0?'No dark-only problems':fix+' dark-only problems')+'</b> · '+tot.texts+' texts read · '+tot.same+' low-contrast texts are the same in light mode (brand colours) · '+tot.byDesign+' soft or disabled texts skipped';
+    RESULT.done=true;
+  }
+  setTimeout(run,700);
+})();</script>

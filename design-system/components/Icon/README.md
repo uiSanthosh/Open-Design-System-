@@ -1,4 +1,4 @@
-Renders a Remix Icon from the embedded set at 20px by default; the bundle ships the 84 glyphs the components use.
+Renders a Remix Icon from the embedded set at 20px by default; the bundle ships the 110 glyphs the components use.
 
 ## Use
 - Use the Line style for controls and the Fill style for status (alert, banner, toast, status badge).
