@@ -903,6 +903,23 @@ button,input,textarea,select{font:inherit;color:inherit}
 @media (max-width:480px){.oui-dr{flex-direction:column}.oui-dr__p{flex-direction:row;flex-wrap:wrap;border-inline-end:0;padding-inline-end:4px;border-bottom:1px solid var(--stroke-soft-200);padding-bottom:8px}.oui-dr__p .oui-mi{width:auto}}
 @media (prefers-reduced-motion:reduce){.oui-pw__bars i,.oui-ie__i{transition:none}}
 
+/* ---------- QA fixes ---------- */
+.oui-sw{height:24px;padding:4px 2px}
+.oui-sw::after{content:"";position:absolute;inset:-6px -4px}
+.oui-sw{position:relative}
+.oui-banner__x,.oui-alert__x{display:inline-grid;place-items:center;width:24px;height:24px}
+.oui-tabh__b:focus-visible,.oui-tabv__b:focus-visible{outline:2px solid var(--primary-base);outline-offset:-2px;border-radius:6px}
+.oui-dr__p{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.oui-dr__p::-webkit-scrollbar{display:none}
+.oui-dr__p .oui-mi{flex:none;white-space:nowrap}
+@media (max-width:520px){
+  .oui-fpop.oui-dr{width:calc(100vw - 32px)}
+  .oui-dr__c{width:100%}
+  .oui-dp{width:100%;padding:12px}
+  .oui-dp__g{grid-template-columns:repeat(7,1fr)}
+  .oui-dp__d,.oui-dp__w{width:100%;max-width:40px;margin-inline:auto}
+}
+
 /* ---------- generated variant matrices ---------- */
 .oui-btn[data-variant=primary][data-mode=filled]{background:var(--primary-base);color:var(--static-white)}
 .oui-btn[data-variant=primary][data-mode=filled]:hover,.oui-btn[data-variant=primary][data-mode=filled].is-hover{background:var(--primary-darker)}

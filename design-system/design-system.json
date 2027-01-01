@@ -29,8 +29,8 @@
   },
   "lastChange": {
     "by": "Sandy",
-    "at": "2027-01-01T12:12:08Z",
+    "at": "2027-01-01T15:39:18Z",
     "via": "Claude chat",
-    "note": "Added 18 Fields components (Password, Search, Copy, Username, Phone, Number, Quantity, Unit, Duration, Time, Date range, Month, Combobox, Tag input, Inline edit, Shortcut, Signature, Volume). Now 93 components."
+    "note": "QA fixes: scroll lock for Drawer and Modal, popups stay on screen, touch tooltips on charts, even chart axis labels, thinner bars, donut legend percent, focus ring on tabs, bigger tap targets for Switch and dismiss buttons, mobile date picker, new menu icon."
   }
 }
