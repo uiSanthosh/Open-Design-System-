@@ -29,8 +29,8 @@
   },
   "lastChange": {
     "by": "Sandy",
-    "at": "2026-12-30T07:06:56Z",
+    "at": "2027-01-01T17:02:58Z",
     "via": "Claude chat",
-    "note": "Full review fixes: props and refs pass through on all components, aria-invalid and Select name/id, Datepicker and Rating ARIA, AA contrast tokens, RTL support, small-screen rules"
+    "note": "Colour review: darker text for light-mode Badge lighter and stroke, Fancy destructive button contrast, Breadcrumb separator, selected month stays filled on hover."
   }
 }
